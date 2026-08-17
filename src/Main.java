@@ -52,7 +52,7 @@ public class Main {
 
             default:
                 System.out.println("PORFAVOR INGRESE UNA DE LAS OPCIONES PERMITIDAS");
-                break;
+                break; 
         }
 
     }
