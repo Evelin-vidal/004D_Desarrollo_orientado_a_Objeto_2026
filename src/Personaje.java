@@ -5,6 +5,9 @@ public class Personaje {
     private int vida;
     boolean esta_vivo = true;
 
+
+
+
     public void validarNombre(String nombre) {
         nombre = nombre.toUpperCase();
         if (nombre.length() < 1) {
@@ -53,5 +56,8 @@ public class Personaje {
         return vida;
 
     }
+    public void trabajar(){
+        System.out.println("Chambeando");
 
+    }
 }
