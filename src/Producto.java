@@ -29,7 +29,7 @@ public abstract class Producto {
     public abstract int calcularPrecioFinal();
 
     public String mostrarInfo(){
-        return "Juego: " + this.nombre + " tiene un precio base de " + this.precioBases + " . Stock: " + this.stock;
+        return "Juego: " + this.nombre + " tiene un precio base de " + this.precioBases + " . Stock: " + this.stock + " Precio final: " + this.calcularPrecioFinal();
     }
 
 

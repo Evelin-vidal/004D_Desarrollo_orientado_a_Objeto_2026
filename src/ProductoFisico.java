@@ -1,6 +1,7 @@
 public class ProductoFisico extends Producto{
     private int CostoEnvio;
 
+    //metodo constructor, cn el super le dice q herede el cmoportamiento o sea los numeros nombres, y agrego cn el this. el costo envio
     ProductoFisico(String nombre, int precioBases, int stock, int CostoEnvio){
         super(nombre, precioBases, stock);
         this.CostoEnvio = CostoEnvio;
@@ -17,7 +18,7 @@ public class ProductoFisico extends Producto{
 
     @Override
     public String mostrarInfo() {
-        return super.mostrarInfo() + "y el costo de envio es: " + this.CostoEnvio;
+        return super.mostrarInfo() + " costo de envio es: " + this.CostoEnvio;
     }
     
 }
